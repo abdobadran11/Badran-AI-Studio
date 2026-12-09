@@ -1,0 +1,9 @@
+torch
+gradio
+ddgs
+pandas
+requests
+gtts
+pypdf
+openpyxl
+pillow
